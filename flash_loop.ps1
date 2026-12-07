@@ -1,5 +1,5 @@
 # Paths aligned to your standalone exe directory
-$Esptool = "esptool.exe"
+$Esptool = ".\esptool.exe"
 $Firmware = "poep4-firmware.factory.bin"
 $Baud = "460800"
 $Count = 1
